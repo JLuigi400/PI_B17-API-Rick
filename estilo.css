@@ -1,0 +1,49 @@
+/*
+~~ Funcion clasica de Root ~~
+Aqui agarra todo el estilo de la pagina sin importar que, indicando en este momento que siempre se posicione literalmente sin espaciado ni nada, arriba a la derecha, las paginas siempre se leen de arriba a la izquierda como su punto de origen.
+*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+}
+
+main{
+    display: grid;
+    /* 
+    ~~ Función Especifica ~~ 
+    Representa una fracción de la disponibilidad de espacio en un contenedor de grid. Y ofreciendo un estilo flexible y amigable para el programador y diseñador en turno.
+    */
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 10px;
+    /*
+    ~~ Función Especifica ~~
+    Dentro del main, que estamos creando una grilla de una fila de 3, el margin al ponerse 2 porcentuales. El primer porcentual afecta el estado vertical y el segundo porcentual afecta el estado horizontal de los tamaños.
+    */
+    margin: 0% 1%;
+}
+/*
+~~ Función de estos 2 container ~~
+El contenedor se crea con un "flex" que actua que se muestren en un tamaño 'horizontal' y el width (ancho), indica que limita a tener el ancho "completo" del espacio delimitado, pero solamente el espacio de la etiqueta "img" (Es decir, toda imagen que contiene la clase.)  
+*/
+.image-container{
+    display: flex;
+}
+
+.image-container img {
+    width: 100%;
+}
+
+
+/*
+~~ Que hace ~~
+Aqui creamos un "espaciado" interno que tiene cada bloque encasillado, y crearlo un sombreado de 10 pixeles para que se denote que son una 'tarjeta individual' y que no afecta al contenido de otra tarjeta, pero si al recuadro de su propio contenido
+*/
+article{
+    padding: 10px;
+    box-shadow: 0px 0px 10px #000;
+}
